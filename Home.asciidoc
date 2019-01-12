@@ -1,0 +1,33 @@
+Game Of Packman.
+
+This project represent a Packman game.
+
+
+The main goal of this game is to eat as many fruits as your packman can eat under the time you heve.
+in the game there is more packman on the map thats help your packman to eat the fruits,and you can also eat thos pacmans and Raise your score.
+
+in the game there also ghosts try to escape from them.if the ghost caught you,you lose points.
+
+also some maps in the game include black boxs if you get stuck in them you lose points.
+
+There is 2 Options to play the Game:
+
+1)	Manual Mode - load the game in file on the menu bar place your packman on  the map by clicking the player option in the menu bar the run the game by clicking run Manual on the game in the menu bar.
+To move your packman click by mouse on the map in the direction you want.
+
+2)	Automatic Mode – load the game and place your packman as in the manual mode, and click Auto run. 
+In this mode your packman and the packman will eat all the fruit automatic, and your packman will avoid the blocks on the map.
+
+in Automatic Mode: the mode ran by an algorithm called dijxtra algorithm.
+the algorithm is an algorithm for finding the shortest paths between nodes in a graph,so we check every fruits who is the closest fruit to our packman then we check if there is a block thet not giving us to walk to the fruit and then we activeted the algorithm that built a edges in the graph that walked from the packman to the pivot of The closest block and 
+so it goes until it reaches the fruit.
+
+
+*have fun!!!!*
+
+Written by: Roi Abramovitch Gal Hadida And Sapir. 
+
+***
+
+
+
