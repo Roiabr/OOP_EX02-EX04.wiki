@@ -8,10 +8,13 @@ This project represent a Packman game.
 image::https://user-images.githubusercontent.com/44756354/51079335-bc040e80-16cd-11e9-9c7b-6305058286e9.PNG[sss]
 
 ----
-The main goal of this game is to eat as many fruits as your packman can eat under the time you heve.
-in the game there is more packman on the map thats help your packman to eat the fruits,and you can also eat thos pacmans and Raise your score.
+The main goal of this game is to eat as many fruits as your packman can eat under the time 
+you heve.
+in the game there is more packman on the map thats help your packman to eat the fruits
+,and you can also eat thos pacmans and Raise your score.
 
-in the game there also ghosts try to escape from them.if the ghost caught you,you lose points.
+in the game there also ghosts try to escape from them.if the ghost caught you,
+you lose points.
 
 also some maps in the game include black boxs if you get stuck in them you lose points.
 
