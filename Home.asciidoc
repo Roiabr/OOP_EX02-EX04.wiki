@@ -1,6 +1,6 @@
-----
-Game Of Packman
-----
+
+# Game Of Packman
+
 
 
 This project represent a Packman game.
@@ -31,17 +31,6 @@ In this mode your packman and the packman will eat all the fruit automatic,
 
 ----
 
-
-*Algorithm*
-----
-in Automatic Mode: the mode ran by an algorithm called dijxtra algorithm.
-the algorithm is an algorithm for finding the shortest paths between nodes in a graph,
-so we check every fruits who is the closest fruit to our packman then we check 
-if there is a block thet not giving us to walk to the fruit and then we activeted 
-the algorithm that built a edges in the graph that walked from the packman to 
-the pivot of The closest block and 
-so it goes until it reaches the fruit.
-----
 
 *have fun!!!!*
 
